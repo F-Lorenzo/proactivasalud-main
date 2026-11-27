@@ -11,9 +11,9 @@ export const es = {
   },
   hero: {
     eyebrow:       'Bienestar integral',
-    headline1:     'El Modelo de Salud',
-    headline2:     'Preventiva e Integral',
-    headlineAccent:'de Argentina.',
+    headline1:     'Programa de',
+    headline2:     'salud preventiva',
+    headlineAccent:'integral y humana.',
     subtitle:      'Proactiva acompaña a todas las personas que quieren vivir mejor, con programas de prevención, salud integral y apoyo humano.',
     cta1:          'Quiero empezar a cuidarme',
     cta2:          'Para empresas y organizaciones',

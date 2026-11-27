@@ -60,8 +60,10 @@ export function HeroSection() {
               className="font-display text-[2.7rem] sm:text-5xl lg:text-[3.4rem] xl:text-[4rem] font-semibold text-navy leading-[1.08] tracking-tight"
             >
               {t.hero.headline1}<br />
-              {t.hero.headline2}<br />
-              <em className="not-italic italic text-brand">{t.hero.headlineAccent}</em>
+              <em className="italic text-brand">
+                {t.hero.headline2}<br />
+                {t.hero.headlineAccent}
+              </em>
             </motion.h1>
 
             {/* Subtitle */}

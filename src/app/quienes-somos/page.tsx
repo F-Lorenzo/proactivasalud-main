@@ -69,10 +69,8 @@ export default function QuienesSomos() {
             </div>
 
             <h1 className="font-display text-3xl lg:text-[2.6rem] text-ink leading-snug tracking-tight">
-              Creemos que los{' '}
-              <span className="text-brand">pequeños hábitos</span>{' '}
-              sostenidos en el tiempo, pueden transformar la salud, el bienestar
-              y la calidad de vida de las personas.
+              Transformamos la prevención en un{' '}
+              <span className="text-brand">modelo integral de cuidado y bienestar</span>.
             </h1>
 
             <Link
@@ -104,42 +102,33 @@ export default function QuienesSomos() {
 
         {/* ── Body copy ───────────────────────────────────────────────── */}
         <section className="py-16 lg:py-24 bg-white">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <div className="grid lg:grid-cols-[1fr_1fr] gap-16 items-start">
-
-              <div className="flex flex-col gap-5">
-                <p className="font-body text-base text-ink-mid leading-relaxed text-justify">
-                  Somos <strong className="font-semibold text-ink">una plataforma de salud preventiva y acompañamiento humano</strong>{' '}
-                  diseñada para anticipar riesgos y generar impacto real en la vida de las personas. Integramos
-                  nutrición, bienestar físico, salud emocional, teleconsulta y seguimiento continuo
-                  para transformar el modelo reactivo actual de atención en un sistema más cercano,
-                  eficiente y sostenible.
-                </p>
-                <p className="font-body text-base text-ink-mid leading-relaxed text-justify">
-                  En Proactiva Salud creemos que{' '}
-                  <strong className="font-semibold text-ink">el verdadero valor de la salud está en llegar antes</strong>.
-                  Combinando cuidado activo, tecnología simple más atención cercana y continua para
-                  ayudar a sostener hábitos saludables. Esta mejora en el bienestar integral, reduce
-                  el uso permanente y evitable del sistema médico.
-                </p>
-              </div>
-
-              <div className="flex flex-col gap-5">
-                <p className="font-body text-base text-ink-mid leading-relaxed text-justify">
-                  Nuestro modelo{' '}
-                  <strong className="font-semibold text-ink">transforma el cuidado cotidiano en impacto real positivo</strong>:
-                  más adherencia al programa, más seguimiento y más prevención, redundan en una mejor
-                  atención para personas que desean vivir mejor. Asimismo, el ecosistema digital
-                  brinda soluciones diferenciadas para instituciones o empresas, que ofrecen
-                  servicios de salud o seguros de vida.
-                </p>
-                <div className="h-px bg-brand-light" aria-hidden="true" />
-                <p className="font-body text-base text-brand font-semibold leading-relaxed italic">
-                  &ldquo;El verdadero valor de la salud está en llegar antes.&rdquo;
-                </p>
-              </div>
-
-            </div>
+          <div className="max-w-4xl mx-auto px-6 lg:px-8 flex flex-col gap-5">
+            <p className="font-body text-base text-ink-mid leading-relaxed text-justify">
+              Proactiva Salud integra prevención y acompañamiento humano, diseñado para promover
+              hábitos saludables, anticipar factores de riesgo y mejorar la calidad de vida de las personas.
+            </p>
+            <p className="font-body text-base text-ink-mid leading-relaxed text-justify">
+              Nuestro modelo se basa en programas de nutrición, actividad física, bienestar emocional,
+              teleconsultas y seguimiento continuo, combinando la atención de profesionales
+              especializados, con herramientas tecnológicas (app) que facilitan el acceso y la
+              continuidad del cuidado.
+            </p>
+            <p className="font-body text-base text-ink-mid leading-relaxed text-justify">
+              La gestión se desarrolla a través de una plataforma digital, con una aplicación que
+              centraliza y articula las prestaciones, permitiendo a cada usuario acceder a sus
+              programas, coordinar turnos con profesionales, realizar el seguimiento de sus
+              actividades y utilizar herramientas de autocuidado desde un único entorno, además de
+              contar con acompañamiento personalizado.
+            </p>
+            <p className="font-body text-base text-ink-mid leading-relaxed text-justify">
+              Por eso, promovemos un modelo que evoluciona pasando de la{' '}
+              <em>atención reactiva hacia la prevención activa</em>, mediante un acompañamiento
+              cercano, personalizado y sostenido en el tiempo.
+            </p>
+            <div className="h-px bg-brand-light mt-2" aria-hidden="true" />
+            <p className="font-body text-base text-brand font-semibold leading-relaxed italic">
+              &ldquo;El verdadero valor de la salud está en llegar antes.&rdquo;
+            </p>
           </div>
         </section>
 

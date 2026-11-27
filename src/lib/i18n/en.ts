@@ -13,9 +13,9 @@ export const en: Translations = {
   },
   hero: {
     eyebrow:       'Comprehensive wellness',
-    headline1:     'The Preventive and',
-    headline2:     'Comprehensive Health Model',
-    headlineAccent:'of Argentina.',
+    headline1:     'A program of',
+    headline2:     'preventive, comprehensive',
+    headlineAccent:'and human health.',
     subtitle:      'Proactiva supports everyone who wants to live better, with prevention programs, comprehensive health and human care.',
     cta1:          'I want to start taking care of myself',
     cta2:          'For businesses and organizations',
